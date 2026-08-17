@@ -1,0 +1,70 @@
+﻿nct_id,brief_title,experimental_result_arm_ids,placebo_result_arm_ids,experimental_group_ids,placebo_group_ids,experimental_arm_count,placebo_arm_count,target_statins,pairing_status
+NCT00094172,Atorvastatin (Lipitor) Therapy in Patients With Clinically Isolated Syndrome (CIS) at Risk for Multiple Sclerosis,2061,2062,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00153166,ARREST PAD (Peripheral Arterial Disease),3996,3998,E2,E4,1,1,atorvastatin,frozen_after_arm_audit
+NCT00180713,Simvastatin as a Treatment for Pulmonary Hypertension,4530,4529,E2,E1,1,1,simvastatin,frozen_after_arm_audit
+NCT00233480,Statin Therapy in Heart Failure: Potential Mechanisms of Benefit,5638,5639,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00239681,JUPITER - Crestor 20mg Versus Placebo in Prevention of Cardiovascular (CV) Events,5779,5778,E2,E1,1,1,rosuvastatin,frozen_after_arm_audit
+NCT00240331,AURORA: Crestor 10mg Versus Placebo in Subjects With End-stage Renal Disease (ESRD),5796,5797,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT00252967,Atorvastatin Therapy for the Prevention of Atrial Fibrillation (SToP-AF),6185,6184,E2,E1,1,1,atorvastatin,frozen_after_arm_audit
+NCT00279708,Atorvastatin to Treat Pulmonary Sarcoidosis,6942,6943,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00335504,"Atorvastatin Calcium, Oligofructose-Enriched Inulin, or Sulindac in Preventing Cancer in Patients at Increased Risk of Developing Colorectal Neoplasia",9043,9046,E1,E4,1,1,atorvastatin,frozen_after_arm_audit
+NCT00344019,Effects of Atorvastatin on Myonecrosis,9234,9235,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00355615,PLUTO: Pediatric Lipid-redUction Trial of rOsuvastatin,9636;9637;9638,9639,E1;E2;E3,E4,3,1,rosuvastatin,frozen_after_arm_audit
+NCT00412841,Atorvastatin to Prevent Avascular Necrosis of Bone in Steroid Treated Exacerbated Systemic Lupus Erythematosus,12111,12112,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00456365,Effect of Statin Therapy on Disease Progression in Autosomal Dominant Polycystic Kidney Disease (ADPKD),14162,14163,E1,E2,1,1,pravastatin,frozen_after_arm_audit
+NCT00473655,Effect of Rosuvastatin on Triglyceride Levels in Mexican Hypertriglyceridemic Patients,14909;14910,14911,E1;E2,E3,2,1,rosuvastatin,frozen_after_arm_audit
+NCT00474240,AEGR-733 and Atorvastatin 20 mg vs. Monotherapy in Moderate Hypercholesterolemia,14943,14942,E2,E1,1,1,atorvastatin,frozen_after_arm_audit
+NCT00486044,Evaluating Simvastatin's Potential Role in Therapy,15441,15442,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00487461,Use of Simvastatin for the Prevention of Vasospasm in Aneurysmal Subarachnoid Hemorrhage,15504;15505,15503,E2;E3,E1,2,1,simvastatin,frozen_after_arm_audit
+NCT00491751,Clinical Utility of Endothelial Dysfunction in PAD,15712,15714,E1,E3,1,1,atorvastatin,frozen_after_arm_audit
+NCT00528580,Statins for the Early Treatment of Sepsis,17234,17235,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00529191,Atorvastatin in New Onset Type 1 Diabetes Mellitus (T1DM),17273,17274,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00529542,A Trial of Lipitor (Atorvastatin) for the Treatment of Polycystic Ovary Syndrome (PCOS) in Women With Elevated Low-density Lipoprotein (LDL) Cholesterol,17303,17304,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00572468,Statin Therapy Versus Placebo Prior to Prostatectomy,19361,19362,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00579098,The Use of Statins Following a Left Atrial Catheter Ablation Procedure to Prevent Atrial Fibrillation,19704,19705,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00588471,Effect of Acute Statin Treatment in Patients Undergoing Percutaneous Coronary Intervention,20157,20158,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00647348,Investigation of Simvastatin in Secondary Progressive Multiple Sclerosis,23083,23084,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00676897,Statin Therapy in the Treatment of Sepsis,24387,24388,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00718328,Simvastatin For Intracerebral Hemorrhage Study,26471,26472,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00739050,Effect of Simvastatin on Endothelial Function in Premenopausal Women With Systemic Lupus Erythematosus (0733-271)(TERMINATED),27478,27479,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00756886,Does Atorvastatin Prevent Post Operative Atrial Fibrillation After Pulmonary Resection: A Randomized Clinical Study,28266,28267,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00791648,Short-term Atorvastatin's Effect on Acute Kidney Injury Following Cardiac Surgery,30072,30073,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00795288,Statins and Cerebral Blood Flow in Subarachnoid Hemorrhage (SAH),30254,30255,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00929734,Effect of Rosuvastatin Therapy in Patients With Stable Chronic Obstructive Pulmonary Disease,36435,36436,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT00939822,Statin Effects on Beta-Amyloid and Cerebral Perfusion in Adults at Risk for Alzheimer's Disease,36899,36900,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT00965185,Statin Therapy to Improve Atherosclerosis in HIV Patients,38189,38190,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT00978419,Pilot Trial of Statin Use in Burn Patients,38812,38813,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT00979121,Statins for Acutely Injured Lungs From Sepsis,38832,38833,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT00988364,"Effects of Ezetimibe, Simvastatin, and Vytorin on Reducing L5 a Subfraction of LDL in Patients With Metabolic Syndrome.",39383,39385,E2,E4,1,1,simvastatin,frozen_after_arm_audit
+NCT01011478,Rosuvastatin in Treating Patients With Stage I or Stage II Colon Cancer That Was Removed By Surgery,40505,40504,E2,E1,1,1,rosuvastatin,frozen_after_arm_audit
+NCT01013870,Mission Connect Mild Traumatic Brain Injury (TBI) Integrated Clinical Protocol,40622,40623,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01061671,Simvastatin Therapy for Moderate and Severe COPD,42687,42688,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT01068626,Rosuvastatin in Visceral Adiposity,42966,42967,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT01071993,Efficacy of Statins In Prevention of CIN,43120,43121,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01082588,"Effects of Pravastatin on Cholesterol, Inflammation and Cognition in Schizophrenia",43647,43648,E1,E2,1,1,pravastatin,frozen_after_arm_audit
+NCT01096875,Effects of Atorvastatin on Endothelial Progenitor Cells After Coronary Surgery,44289,44290,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01105975,A Study of LY2484595 in Patients With High LDL-C or Low HDL-C,44715;44717;44719,44714,E5;E7;E9,E4,3,1,atorvastatin;rosuvastatin;simvastatin,frozen_after_arm_audit
+NCT01142336,Effects of Simvastatin on Biomarkers,46394,46395,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT01218802,Use of Rosuvastatin in HIV-Infected Subjects to Modulate Cardiovascular Risks,50144,50145,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT01236365,Statins in Children With Type 1 Diabetes and Hypercholesterolemia,50969,50970,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01259284,Fish Oil Versus Statins Versus Placebos in Reducing Atrial Fibrillation in Patients Undergoing Thoracic Surgery for Lung Cancer,52034,52036,E1,E3,1,1,atorvastatin,frozen_after_arm_audit
+NCT01375075,A Study of LY2484595 in Japanese Subjects,57301,57300,E5,E4,1,1,atorvastatin,frozen_after_arm_audit
+NCT01517893,Clinical Trial of Simvastatin to Treat Generalized Vitiligo,63156,63157,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT01733953,Statin Therapy in Young Adult Survivors of Childhood Cancer,72152,72153,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01785615,Prothrombotic Inflammatory Markers in Women With Metabolic Syndrome - Effect of Atorvastatin,74257,74258,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT01813357,Does Rosuvastatin Delay Progression of Atherosclerosis in HIV,75354,75353,E2,E1,1,1,rosuvastatin,frozen_after_arm_audit
+NCT01952288,Simvastatin for mTBI,80944,80945,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT01988571,Preventing Anthracycline Cardiovascular Toxicity With Statins (PREVENT),82677,82678,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02056340,Statin Therapy in Acute Influenza,85517,85518,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02084069,Atrovastatin for Preventing Atrial Fibrillation Following Open Cardiac Valve Repair,86639,86640,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02135029,Randomized Clinical Trial of Bococizumab (PF-04950615; RN316) in Subjects Who Are Intolerant to Statins,88649,88647,E3,E1,1,1,atorvastatin,frozen_after_arm_audit
+NCT02189837,Effects on Lipoprotein Metabolism From PCSK9 Inhibition Utilizing a Monoclonal Antibody,90732,90731,E2,E1,1,1,atorvastatin,frozen_after_arm_audit
+NCT02197065,Pilot Study of Atorvastatin for Orthopedic Surgery Patients,90983,90984,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02370784,Atorvastatin for Microvascular Endothelial Function and Raynaud in Early Diffuse Scleroderma,97694,97695,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02546323,A phase3 Study Measuring the Effect of Rosuvastatin 20 mg on Carotid Intima-Media Thickness in Chinese Subjects With Subclinical Atherosclerosis,104302,104303,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit
+NCT02674204,STOP Heart Disease in Breast Cancer Survivors Trial,109039,109040,E1,E2,1,1,atorvastatin,frozen_after_arm_audit
+NCT02743364,"Simvastatin in Reducing Pancreatitis in Patients With Recurrent, Acute or Chronic Pancreatitis",111713,111714,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT03219372,Pravastatin Intervention to Delay Hepatocellular Carcinoma Recurrence,125338,125339,E1,E2,1,1,pravastatin,frozen_after_arm_audit
+NCT03400475,Use of Topical Subgingival Application of Simvastatin Gel in the Treatment of Peri-Implant Mucositis,130095,130096,E1,E2,1,1,simvastatin,frozen_after_arm_audit
+NCT03452891,Effect of Locally-Applied Simvastatin on Clinical Attachment Level and Alveolar Bone in Periodontal Maintenance Patients,131404,131405,E1,E2,1,1,,frozen_after_arm_audit
+NCT04846231,"Supplements, Placebo, or Rosuvastatin Study",151716,151717,E1,E2,1,1,rosuvastatin,frozen_after_arm_audit

@@ -1,0 +1,17 @@
+{
+  "xml_extraction": {"acceptable": 100, "sample": 100},
+  "results_arm_linkage": {
+    "acceptable": 82,
+    "sample": 100,
+    "stored_links_correct": 64,
+    "stored_links_reviewed": 64,
+    "missed_links": 17,
+    "indeterminate": 1
+  },
+  "terminology": {
+    "strict_mapping": {"acceptable": 90, "sample": 90},
+    "semantic_enhancement": {"acceptable": 105, "sample": 120},
+    "unmapped_decisions": {"acceptable": 63, "sample": 90}
+  },
+  "llm_regimen": {"usable": 99, "sample": 100}
+}

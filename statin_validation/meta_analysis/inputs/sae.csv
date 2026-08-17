@@ -1,0 +1,269 @@
+﻿nct_id,composite_outcome,event_e,event_c,n_e,n_c,arms_e,arms_c,n_pts_experimental,n_pts_placebo,proxy,endpoint
+NCT00094172,Abnormal liver transaminases,1.0,0.0,51.0,32.0,1,1,1,1,capped_sum,Abnormal liver transaminases
+NCT00239681,Abdominal pain,13.0,13.0,8869.0,8864.0,1,1,3,3,capped_sum,Abdominal pain
+NCT00239681,Abnormal liver transaminases,0.0,3.0,8869.0,8864.0,1,1,1,1,capped_sum,Abnormal liver transaminases
+NCT00239681,Acute kidney injury,6.0,6.0,8869.0,8864.0,1,1,1,1,capped_sum,Acute kidney injury
+NCT00239681,Altered sensation,2.0,1.0,8869.0,8864.0,1,1,3,3,capped_sum,Altered sensation
+NCT00239681,Anaemia,16.0,13.0,8869.0,8864.0,1,1,3,3,capped_sum,Anaemia
+NCT00239681,Anaphylactic reaction or hypersensitivity,6.0,0.0,8869.0,8864.0,1,1,2,2,capped_sum,Anaphylactic reaction or hypersensitivity
+NCT00239681,Angioedema,3.0,2.0,8869.0,8864.0,1,1,2,2,capped_sum,Angioedema
+NCT00239681,"Asthenia, Fatigue, and malaise",0.0,4.0,8869.0,8864.0,1,1,3,3,capped_sum,"Asthenia, Fatigue, and malaise"
+NCT00239681,Cholestasis and jaundice,1.0,3.0,8869.0,8864.0,1,1,2,2,capped_sum,Cholestasis and jaundice
+NCT00239681,Cognitive or memory impairment,7.0,2.0,8869.0,8864.0,1,1,2,2,capped_sum,Cognitive or memory impairment
+NCT00239681,Constipation,1.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Constipation
+NCT00239681,Cough,0.0,2.0,8869.0,8864.0,1,1,1,1,capped_sum,Cough
+NCT00239681,Deafness,0.0,2.0,8869.0,8864.0,1,1,1,1,capped_sum,Deafness
+NCT00239681,Dementia including Alzheimer's disease,0.0,3.0,8869.0,8864.0,1,1,2,2,capped_sum,Dementia including Alzheimer's disease
+NCT00239681,Depression,9.0,2.0,8869.0,8864.0,1,1,2,2,capped_sum,Depression
+NCT00239681,Dermatitis and eczema,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Dermatitis and eczema
+NCT00239681,Diarrhoea,5.0,8.0,8869.0,8864.0,1,1,1,1,capped_sum,Diarrhoea
+NCT00239681,Diplopia,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Diplopia
+NCT00239681,Dizziness,19.0,22.0,8869.0,8864.0,1,1,3,3,capped_sum,Dizziness
+NCT00239681,Dyspepsia,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Dyspepsia
+NCT00239681,Dyspnoea,8.0,6.0,8869.0,8864.0,1,1,1,1,capped_sum,Dyspnoea
+NCT00239681,Dysuria,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Dysuria
+NCT00239681,Epistaxis,4.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Epistaxis
+NCT00239681,Erectile and sexual dysfunction,2.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Erectile and sexual dysfunction
+NCT00239681,Haematuria,11.0,6.0,8869.0,8864.0,1,1,1,1,capped_sum,Haematuria
+NCT00239681,Headache,4.0,3.0,8869.0,8864.0,1,1,2,2,capped_sum,Headache
+NCT00239681,Hepatic failure or damage,0.0,2.0,8869.0,8864.0,1,1,1,1,capped_sum,Hepatic failure or damage
+NCT00239681,Hepatitis,2.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Hepatitis
+NCT00239681,Hyperglycaemia,1.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Hyperglycaemia
+NCT00239681,Hypoglycaemia,4.0,0.0,8869.0,8864.0,1,1,2,2,capped_sum,Hypoglycaemia
+NCT00239681,Immune conditions affecting muscle,2.0,1.0,8869.0,8864.0,1,1,3,3,capped_sum,Immune conditions affecting muscle
+NCT00239681,Interstitial lung disease,3.0,3.0,8869.0,8864.0,1,1,2,2,capped_sum,Interstitial lung disease
+NCT00239681,Joint swelling or pain,55.0,53.0,8869.0,8864.0,1,1,2,2,capped_sum,Joint swelling or pain
+NCT00239681,Laryngeal pain,1.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Laryngeal pain
+NCT00239681,Micturition disorder,9.0,5.0,8869.0,8864.0,1,1,3,3,capped_sum,Micturition disorder
+NCT00239681,Nasopharyngitis,3.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Nasopharyngitis
+NCT00239681,Nausea and vomiting,3.0,2.0,8869.0,8864.0,1,1,2,2,capped_sum,Nausea and vomiting
+NCT00239681,Non-specific muscle disorder,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Non-specific muscle disorder
+NCT00239681,Oedema,1.0,5.0,8869.0,8864.0,1,1,1,1,capped_sum,Oedema
+NCT00239681,Other liver function test abnormality,1.0,1.0,8869.0,8864.0,1,1,2,2,capped_sum,Other liver function test abnormality
+NCT00239681,Other skin condition,1.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Other skin condition
+NCT00239681,Pain,49.0,32.0,8869.0,8864.0,1,1,8,8,capped_sum,Pain
+NCT00239681,Pancreatitis,12.0,12.0,8869.0,8864.0,1,1,2,2,capped_sum,Pancreatitis
+NCT00239681,Peripheral or poly-neuropathy,3.0,0.0,8869.0,8864.0,1,1,3,3,capped_sum,Peripheral or poly-neuropathy
+NCT00239681,Pyrexia,4.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Pyrexia
+NCT00239681,Rash or urticaria,3.0,1.0,8869.0,8864.0,1,1,4,4,capped_sum,Rash or urticaria
+NCT00239681,Serious skin drug reactions,0.0,1.0,8869.0,8864.0,1,1,1,1,capped_sum,Serious skin drug reactions
+NCT00239681,Sleep-related disorders,2.0,0.0,8869.0,8864.0,1,1,1,1,capped_sum,Sleep-related disorders
+NCT00239681,Tendon problems,3.0,4.0,8869.0,8864.0,1,1,2,2,capped_sum,Tendon problems
+NCT00239681,Thrombocytopenia,1.0,2.0,8869.0,8864.0,1,1,1,1,capped_sum,Thrombocytopenia
+NCT00239681,Visual impairment,1.0,1.0,8869.0,8864.0,1,1,2,2,capped_sum,Visual impairment
+NCT00240331,Abdominal pain,22.0,17.0,1389.0,1378.0,1,1,2,2,capped_sum,Abdominal pain
+NCT00240331,Abnormal liver transaminases,1.0,0.0,1389.0,1378.0,1,1,1,1,capped_sum,Abnormal liver transaminases
+NCT00240331,Altered sensation,1.0,0.0,1389.0,1378.0,1,1,1,1,capped_sum,Altered sensation
+NCT00240331,Anaemia,1.0,0.0,1389.0,1378.0,1,1,1,1,capped_sum,Anaemia
+NCT00240331,Anaphylactic reaction or hypersensitivity,1.0,2.0,1389.0,1378.0,1,1,2,2,capped_sum,Anaphylactic reaction or hypersensitivity
+NCT00240331,"Asthenia, Fatigue, and malaise",11.0,16.0,1389.0,1378.0,1,1,3,3,capped_sum,"Asthenia, Fatigue, and malaise"
+NCT00240331,Cholestasis and jaundice,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Cholestasis and jaundice
+NCT00240331,Cognitive or memory impairment,8.0,13.0,1389.0,1378.0,1,1,5,5,capped_sum,Cognitive or memory impairment
+NCT00240331,Constipation,3.0,2.0,1389.0,1378.0,1,1,1,1,capped_sum,Constipation
+NCT00240331,Cough,1.0,0.0,1389.0,1378.0,1,1,1,1,capped_sum,Cough
+NCT00240331,Decreased appetite,1.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Decreased appetite
+NCT00240331,Dementia including Alzheimer's disease,5.0,0.0,1389.0,1378.0,1,1,4,4,capped_sum,Dementia including Alzheimer's disease
+NCT00240331,Depression,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Depression
+NCT00240331,Diarrhoea,13.0,9.0,1389.0,1378.0,1,1,1,1,capped_sum,Diarrhoea
+NCT00240331,Diplopia,1.0,0.0,1389.0,1378.0,1,1,1,1,capped_sum,Diplopia
+NCT00240331,Dizziness,11.0,9.0,1389.0,1378.0,1,1,2,2,capped_sum,Dizziness
+NCT00240331,Dyspepsia,1.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Dyspepsia
+NCT00240331,Dyspnoea,20.0,22.0,1389.0,1378.0,1,1,2,2,capped_sum,Dyspnoea
+NCT00240331,Dysuria,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Dysuria
+NCT00240331,Epistaxis,7.0,3.0,1389.0,1378.0,1,1,1,1,capped_sum,Epistaxis
+NCT00240331,Haematuria,5.0,8.0,1389.0,1378.0,1,1,1,1,capped_sum,Haematuria
+NCT00240331,Headache,3.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Headache
+NCT00240331,Hepatic failure or damage,1.0,1.0,1389.0,1378.0,1,1,2,2,capped_sum,Hepatic failure or damage
+NCT00240331,Hepatitis,1.0,2.0,1389.0,1378.0,1,1,2,2,capped_sum,Hepatitis
+NCT00240331,Hyperglycaemia,3.0,1.0,1389.0,1378.0,1,1,2,2,capped_sum,Hyperglycaemia
+NCT00240331,Hypoglycaemia,7.0,10.0,1389.0,1378.0,1,1,2,2,capped_sum,Hypoglycaemia
+NCT00240331,Immune conditions affecting muscle,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Immune conditions affecting muscle
+NCT00240331,Interstitial lung disease,1.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Interstitial lung disease
+NCT00240331,Joint swelling or pain,7.0,14.0,1389.0,1378.0,1,1,3,3,capped_sum,Joint swelling or pain
+NCT00240331,Micturition disorder,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Micturition disorder
+NCT00240331,Nasopharyngitis,0.0,2.0,1389.0,1378.0,1,1,1,1,capped_sum,Nasopharyngitis
+NCT00240331,Nausea and vomiting,9.0,8.0,1389.0,1378.0,1,1,2,2,capped_sum,Nausea and vomiting
+NCT00240331,Oedema,2.0,2.0,1389.0,1378.0,1,1,1,1,capped_sum,Oedema
+NCT00240331,Other liver function test abnormality,2.0,0.0,1389.0,1378.0,1,1,2,2,capped_sum,Other liver function test abnormality
+NCT00240331,Pain,11.0,10.0,1389.0,1378.0,1,1,5,5,capped_sum,Pain
+NCT00240331,Pancreatitis,3.0,3.0,1389.0,1378.0,1,1,2,2,capped_sum,Pancreatitis
+NCT00240331,Peripheral or poly-neuropathy,3.0,2.0,1389.0,1378.0,1,1,5,5,capped_sum,Peripheral or poly-neuropathy
+NCT00240331,Pyrexia,14.0,16.0,1389.0,1378.0,1,1,2,2,capped_sum,Pyrexia
+NCT00240331,Sleep-related disorders,3.0,0.0,1389.0,1378.0,1,1,2,2,capped_sum,Sleep-related disorders
+NCT00240331,Tendon problems,3.0,3.0,1389.0,1378.0,1,1,3,3,capped_sum,Tendon problems
+NCT00240331,Thrombocytopenia,1.0,2.0,1389.0,1378.0,1,1,1,1,capped_sum,Thrombocytopenia
+NCT00240331,Tinnitus,0.0,1.0,1389.0,1378.0,1,1,1,1,capped_sum,Tinnitus
+NCT00240331,Vasculitis,1.0,1.0,1389.0,1378.0,1,1,2,2,capped_sum,Vasculitis
+NCT00279708,Altered sensation,0.0,1.0,27.0,28.0,1,1,1,1,capped_sum,Altered sensation
+NCT00279708,Hypoglycaemia,0.0,2.0,27.0,28.0,1,1,1,1,capped_sum,Hypoglycaemia
+NCT00279708,Joint swelling or pain,0.0,1.0,27.0,28.0,1,1,1,1,capped_sum,Joint swelling or pain
+NCT00279708,Pain,0.0,1.0,27.0,28.0,1,1,1,1,capped_sum,Pain
+NCT00279708,Pyrexia,1.0,0.0,27.0,28.0,1,1,1,1,capped_sum,Pyrexia
+NCT00355615,Rash or urticaria,0.0,0.0,130.0,46.0,3,1,3,1,capped_sum,Rash or urticaria
+NCT00355615,Vision blurred,0.0,1.0,130.0,46.0,3,1,3,1,capped_sum,Vision blurred
+NCT00412841,Abdominal pain,1.0,0.0,22.0,21.0,1,1,1,1,capped_sum,Abdominal pain
+NCT00412841,Pyrexia,0.0,1.0,22.0,21.0,1,1,1,1,capped_sum,Pyrexia
+NCT00572468,Nausea and vomiting,0.0,1.0,20.0,16.0,1,1,1,1,capped_sum,Nausea and vomiting
+NCT00572468,Pain,3.0,0.0,20.0,16.0,1,1,1,1,capped_sum,Pain
+NCT00647348,Depression,1.0,0.0,70.0,70.0,1,1,1,1,capped_sum,Depression
+NCT00979121,Abnormal liver transaminases,1.0,0.0,379.0,366.0,1,1,1,1,capped_sum,Abnormal liver transaminases
+NCT00979121,Acute kidney injury,1.0,0.0,379.0,366.0,1,1,1,1,capped_sum,Acute kidney injury
+NCT00979121,Cognitive or memory impairment,0.0,1.0,379.0,366.0,1,1,1,1,capped_sum,Cognitive or memory impairment
+NCT00979121,Pyrexia,2.0,0.0,379.0,366.0,1,1,1,1,capped_sum,Pyrexia
+NCT00979121,Thrombocytopenia,0.0,1.0,379.0,366.0,1,1,1,1,capped_sum,Thrombocytopenia
+NCT01011478,Abdominal pain,0.0,5.0,196.0,191.0,1,1,1,1,capped_sum,Abdominal pain
+NCT01011478,Anaemia,1.0,0.0,196.0,191.0,1,1,1,1,capped_sum,Anaemia
+NCT01011478,Dizziness,1.0,0.0,196.0,191.0,1,1,1,1,capped_sum,Dizziness
+NCT01011478,Hyperglycaemia,1.0,0.0,196.0,191.0,1,1,1,1,capped_sum,Hyperglycaemia
+NCT01011478,Nausea and vomiting,0.0,1.0,196.0,191.0,1,1,1,1,capped_sum,Nausea and vomiting
+NCT01061671,"Asthenia, Fatigue, and malaise",0.0,1.0,433.0,452.0,1,1,1,1,capped_sum,"Asthenia, Fatigue, and malaise"
+NCT01061671,Dizziness,7.0,1.0,433.0,452.0,1,1,2,2,capped_sum,Dizziness
+NCT01061671,Epistaxis,1.0,0.0,433.0,452.0,1,1,1,1,capped_sum,Epistaxis
+NCT01061671,Pain,0.0,2.0,433.0,452.0,1,1,1,1,capped_sum,Pain
+NCT01068626,Depression,1.0,0.0,30.0,29.0,1,1,1,1,capped_sum,Depression
+NCT01375075,Pyrexia,0.0,0.0,27.0,28.0,1,1,1,1,capped_sum,Pyrexia
+NCT01988571,Abdominal pain,1.0,0.0,139.0,140.0,1,1,1,1,capped_sum,Abdominal pain
+NCT01988571,Diarrhoea,1.0,0.0,139.0,140.0,1,1,1,1,capped_sum,Diarrhoea
+NCT01988571,Dyspnoea,0.0,2.0,139.0,140.0,1,1,1,1,capped_sum,Dyspnoea
+NCT02135029,Pain,0.0,0.0,36.0,73.0,1,1,2,2,capped_sum,Pain
+NCT02189837,Hepatic failure or damage,0.0,0.0,22.0,21.0,1,1,1,1,capped_sum,Hepatic failure or damage
+NCT02546323,Dizziness,1.0,0.0,272.0,268.0,1,1,1,1,capped_sum,Dizziness
+NCT02546323,Pyrexia,1.0,0.0,272.0,268.0,1,1,1,1,capped_sum,Pyrexia
+NCT02546323,Vasculitis,0.0,1.0,272.0,268.0,1,1,1,1,capped_sum,Vasculitis
+NCT02674204,Diarrhoea,0.0,1.0,1.0,1.0,1,1,1,1,capped_sum,Diarrhoea
+NCT02743364,Abdominal pain,0.0,1.0,6.0,2.0,1,1,1,1,capped_sum,Abdominal pain
+NCT02743364,Pancreatitis,5.0,1.0,6.0,2.0,1,1,1,1,capped_sum,Pancreatitis
+NCT00094172,Abnormal liver transaminases,1.0,0.0,51.0,32.0,1,1,1,1,max_pt,Abnormal liver transaminases
+NCT00239681,Abdominal pain,9.0,7.0,8869.0,8864.0,1,1,3,3,max_pt,Abdominal pain
+NCT00239681,Abnormal liver transaminases,0.0,3.0,8869.0,8864.0,1,1,1,1,max_pt,Abnormal liver transaminases
+NCT00239681,Acute kidney injury,6.0,6.0,8869.0,8864.0,1,1,1,1,max_pt,Acute kidney injury
+NCT00239681,Altered sensation,1.0,1.0,8869.0,8864.0,1,1,3,3,max_pt,Altered sensation
+NCT00239681,Anaemia,15.0,11.0,8869.0,8864.0,1,1,3,3,max_pt,Anaemia
+NCT00239681,Anaphylactic reaction or hypersensitivity,4.0,0.0,8869.0,8864.0,1,1,2,2,max_pt,Anaphylactic reaction or hypersensitivity
+NCT00239681,Angioedema,2.0,2.0,8869.0,8864.0,1,1,2,2,max_pt,Angioedema
+NCT00239681,"Asthenia, Fatigue, and malaise",0.0,2.0,8869.0,8864.0,1,1,3,3,max_pt,"Asthenia, Fatigue, and malaise"
+NCT00239681,Cholestasis and jaundice,1.0,2.0,8869.0,8864.0,1,1,2,2,max_pt,Cholestasis and jaundice
+NCT00239681,Cognitive or memory impairment,7.0,1.0,8869.0,8864.0,1,1,2,2,max_pt,Cognitive or memory impairment
+NCT00239681,Constipation,1.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Constipation
+NCT00239681,Cough,0.0,2.0,8869.0,8864.0,1,1,1,1,max_pt,Cough
+NCT00239681,Deafness,0.0,2.0,8869.0,8864.0,1,1,1,1,max_pt,Deafness
+NCT00239681,Dementia including Alzheimer's disease,0.0,2.0,8869.0,8864.0,1,1,2,2,max_pt,Dementia including Alzheimer's disease
+NCT00239681,Depression,7.0,2.0,8869.0,8864.0,1,1,2,2,max_pt,Depression
+NCT00239681,Dermatitis and eczema,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Dermatitis and eczema
+NCT00239681,Diarrhoea,5.0,8.0,8869.0,8864.0,1,1,1,1,max_pt,Diarrhoea
+NCT00239681,Diplopia,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Diplopia
+NCT00239681,Dizziness,11.0,15.0,8869.0,8864.0,1,1,3,3,max_pt,Dizziness
+NCT00239681,Dyspepsia,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Dyspepsia
+NCT00239681,Dyspnoea,8.0,6.0,8869.0,8864.0,1,1,1,1,max_pt,Dyspnoea
+NCT00239681,Dysuria,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Dysuria
+NCT00239681,Epistaxis,4.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Epistaxis
+NCT00239681,Erectile and sexual dysfunction,2.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Erectile and sexual dysfunction
+NCT00239681,Haematuria,11.0,6.0,8869.0,8864.0,1,1,1,1,max_pt,Haematuria
+NCT00239681,Headache,3.0,3.0,8869.0,8864.0,1,1,2,2,max_pt,Headache
+NCT00239681,Hepatic failure or damage,0.0,2.0,8869.0,8864.0,1,1,1,1,max_pt,Hepatic failure or damage
+NCT00239681,Hepatitis,2.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Hepatitis
+NCT00239681,Hyperglycaemia,1.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Hyperglycaemia
+NCT00239681,Hypoglycaemia,3.0,0.0,8869.0,8864.0,1,1,2,2,max_pt,Hypoglycaemia
+NCT00239681,Immune conditions affecting muscle,1.0,1.0,8869.0,8864.0,1,1,3,3,max_pt,Immune conditions affecting muscle
+NCT00239681,Interstitial lung disease,3.0,3.0,8869.0,8864.0,1,1,2,2,max_pt,Interstitial lung disease
+NCT00239681,Joint swelling or pain,48.0,53.0,8869.0,8864.0,1,1,2,2,max_pt,Joint swelling or pain
+NCT00239681,Laryngeal pain,1.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Laryngeal pain
+NCT00239681,Micturition disorder,7.0,5.0,8869.0,8864.0,1,1,3,3,max_pt,Micturition disorder
+NCT00239681,Nasopharyngitis,3.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Nasopharyngitis
+NCT00239681,Nausea and vomiting,2.0,2.0,8869.0,8864.0,1,1,2,2,max_pt,Nausea and vomiting
+NCT00239681,Non-specific muscle disorder,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Non-specific muscle disorder
+NCT00239681,Oedema,1.0,5.0,8869.0,8864.0,1,1,1,1,max_pt,Oedema
+NCT00239681,Other liver function test abnormality,1.0,1.0,8869.0,8864.0,1,1,2,2,max_pt,Other liver function test abnormality
+NCT00239681,Other skin condition,1.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Other skin condition
+NCT00239681,Pain,29.0,22.0,8869.0,8864.0,1,1,8,8,max_pt,Pain
+NCT00239681,Pancreatitis,9.0,6.0,8869.0,8864.0,1,1,2,2,max_pt,Pancreatitis
+NCT00239681,Peripheral or poly-neuropathy,1.0,0.0,8869.0,8864.0,1,1,3,3,max_pt,Peripheral or poly-neuropathy
+NCT00239681,Pyrexia,4.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Pyrexia
+NCT00239681,Rash or urticaria,1.0,1.0,8869.0,8864.0,1,1,4,4,max_pt,Rash or urticaria
+NCT00239681,Serious skin drug reactions,0.0,1.0,8869.0,8864.0,1,1,1,1,max_pt,Serious skin drug reactions
+NCT00239681,Sleep-related disorders,2.0,0.0,8869.0,8864.0,1,1,1,1,max_pt,Sleep-related disorders
+NCT00239681,Tendon problems,2.0,3.0,8869.0,8864.0,1,1,2,2,max_pt,Tendon problems
+NCT00239681,Thrombocytopenia,1.0,2.0,8869.0,8864.0,1,1,1,1,max_pt,Thrombocytopenia
+NCT00239681,Visual impairment,1.0,1.0,8869.0,8864.0,1,1,2,2,max_pt,Visual impairment
+NCT00240331,Abdominal pain,17.0,12.0,1389.0,1378.0,1,1,2,2,max_pt,Abdominal pain
+NCT00240331,Abnormal liver transaminases,1.0,0.0,1389.0,1378.0,1,1,1,1,max_pt,Abnormal liver transaminases
+NCT00240331,Altered sensation,1.0,0.0,1389.0,1378.0,1,1,1,1,max_pt,Altered sensation
+NCT00240331,Anaemia,1.0,0.0,1389.0,1378.0,1,1,1,1,max_pt,Anaemia
+NCT00240331,Anaphylactic reaction or hypersensitivity,1.0,2.0,1389.0,1378.0,1,1,2,2,max_pt,Anaphylactic reaction or hypersensitivity
+NCT00240331,"Asthenia, Fatigue, and malaise",5.0,10.0,1389.0,1378.0,1,1,3,3,max_pt,"Asthenia, Fatigue, and malaise"
+NCT00240331,Cholestasis and jaundice,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Cholestasis and jaundice
+NCT00240331,Cognitive or memory impairment,6.0,10.0,1389.0,1378.0,1,1,5,5,max_pt,Cognitive or memory impairment
+NCT00240331,Constipation,3.0,2.0,1389.0,1378.0,1,1,1,1,max_pt,Constipation
+NCT00240331,Cough,1.0,0.0,1389.0,1378.0,1,1,1,1,max_pt,Cough
+NCT00240331,Decreased appetite,1.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Decreased appetite
+NCT00240331,Dementia including Alzheimer's disease,2.0,0.0,1389.0,1378.0,1,1,4,4,max_pt,Dementia including Alzheimer's disease
+NCT00240331,Depression,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Depression
+NCT00240331,Diarrhoea,13.0,9.0,1389.0,1378.0,1,1,1,1,max_pt,Diarrhoea
+NCT00240331,Diplopia,1.0,0.0,1389.0,1378.0,1,1,1,1,max_pt,Diplopia
+NCT00240331,Dizziness,10.0,7.0,1389.0,1378.0,1,1,2,2,max_pt,Dizziness
+NCT00240331,Dyspepsia,1.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Dyspepsia
+NCT00240331,Dyspnoea,19.0,22.0,1389.0,1378.0,1,1,2,2,max_pt,Dyspnoea
+NCT00240331,Dysuria,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Dysuria
+NCT00240331,Epistaxis,7.0,3.0,1389.0,1378.0,1,1,1,1,max_pt,Epistaxis
+NCT00240331,Haematuria,5.0,8.0,1389.0,1378.0,1,1,1,1,max_pt,Haematuria
+NCT00240331,Headache,3.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Headache
+NCT00240331,Hepatic failure or damage,1.0,1.0,1389.0,1378.0,1,1,2,2,max_pt,Hepatic failure or damage
+NCT00240331,Hepatitis,1.0,1.0,1389.0,1378.0,1,1,2,2,max_pt,Hepatitis
+NCT00240331,Hyperglycaemia,3.0,1.0,1389.0,1378.0,1,1,2,2,max_pt,Hyperglycaemia
+NCT00240331,Hypoglycaemia,7.0,8.0,1389.0,1378.0,1,1,2,2,max_pt,Hypoglycaemia
+NCT00240331,Immune conditions affecting muscle,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Immune conditions affecting muscle
+NCT00240331,Interstitial lung disease,1.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Interstitial lung disease
+NCT00240331,Joint swelling or pain,5.0,7.0,1389.0,1378.0,1,1,3,3,max_pt,Joint swelling or pain
+NCT00240331,Micturition disorder,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Micturition disorder
+NCT00240331,Nasopharyngitis,0.0,2.0,1389.0,1378.0,1,1,1,1,max_pt,Nasopharyngitis
+NCT00240331,Nausea and vomiting,7.0,7.0,1389.0,1378.0,1,1,2,2,max_pt,Nausea and vomiting
+NCT00240331,Oedema,2.0,2.0,1389.0,1378.0,1,1,1,1,max_pt,Oedema
+NCT00240331,Other liver function test abnormality,1.0,0.0,1389.0,1378.0,1,1,2,2,max_pt,Other liver function test abnormality
+NCT00240331,Pain,6.0,5.0,1389.0,1378.0,1,1,5,5,max_pt,Pain
+NCT00240331,Pancreatitis,2.0,3.0,1389.0,1378.0,1,1,2,2,max_pt,Pancreatitis
+NCT00240331,Peripheral or poly-neuropathy,1.0,1.0,1389.0,1378.0,1,1,5,5,max_pt,Peripheral or poly-neuropathy
+NCT00240331,Pyrexia,13.0,15.0,1389.0,1378.0,1,1,2,2,max_pt,Pyrexia
+NCT00240331,Sleep-related disorders,2.0,0.0,1389.0,1378.0,1,1,2,2,max_pt,Sleep-related disorders
+NCT00240331,Tendon problems,3.0,1.0,1389.0,1378.0,1,1,3,3,max_pt,Tendon problems
+NCT00240331,Thrombocytopenia,1.0,2.0,1389.0,1378.0,1,1,1,1,max_pt,Thrombocytopenia
+NCT00240331,Tinnitus,0.0,1.0,1389.0,1378.0,1,1,1,1,max_pt,Tinnitus
+NCT00240331,Vasculitis,1.0,1.0,1389.0,1378.0,1,1,2,2,max_pt,Vasculitis
+NCT00279708,Altered sensation,0.0,1.0,27.0,28.0,1,1,1,1,max_pt,Altered sensation
+NCT00279708,Hypoglycaemia,0.0,2.0,27.0,28.0,1,1,1,1,max_pt,Hypoglycaemia
+NCT00279708,Joint swelling or pain,0.0,1.0,27.0,28.0,1,1,1,1,max_pt,Joint swelling or pain
+NCT00279708,Pain,0.0,1.0,27.0,28.0,1,1,1,1,max_pt,Pain
+NCT00279708,Pyrexia,1.0,0.0,27.0,28.0,1,1,1,1,max_pt,Pyrexia
+NCT00355615,Rash or urticaria,0.0,0.0,130.0,46.0,3,1,3,1,max_pt,Rash or urticaria
+NCT00355615,Vision blurred,0.0,1.0,130.0,46.0,3,1,3,1,max_pt,Vision blurred
+NCT00412841,Abdominal pain,1.0,0.0,22.0,21.0,1,1,1,1,max_pt,Abdominal pain
+NCT00412841,Pyrexia,0.0,1.0,22.0,21.0,1,1,1,1,max_pt,Pyrexia
+NCT00572468,Nausea and vomiting,0.0,1.0,20.0,16.0,1,1,1,1,max_pt,Nausea and vomiting
+NCT00572468,Pain,3.0,0.0,20.0,16.0,1,1,1,1,max_pt,Pain
+NCT00647348,Depression,1.0,0.0,70.0,70.0,1,1,1,1,max_pt,Depression
+NCT00979121,Abnormal liver transaminases,1.0,0.0,379.0,366.0,1,1,1,1,max_pt,Abnormal liver transaminases
+NCT00979121,Acute kidney injury,1.0,0.0,379.0,366.0,1,1,1,1,max_pt,Acute kidney injury
+NCT00979121,Cognitive or memory impairment,0.0,1.0,379.0,366.0,1,1,1,1,max_pt,Cognitive or memory impairment
+NCT00979121,Pyrexia,2.0,0.0,379.0,366.0,1,1,1,1,max_pt,Pyrexia
+NCT00979121,Thrombocytopenia,0.0,1.0,379.0,366.0,1,1,1,1,max_pt,Thrombocytopenia
+NCT01011478,Abdominal pain,0.0,5.0,196.0,191.0,1,1,1,1,max_pt,Abdominal pain
+NCT01011478,Anaemia,1.0,0.0,196.0,191.0,1,1,1,1,max_pt,Anaemia
+NCT01011478,Dizziness,1.0,0.0,196.0,191.0,1,1,1,1,max_pt,Dizziness
+NCT01011478,Hyperglycaemia,1.0,0.0,196.0,191.0,1,1,1,1,max_pt,Hyperglycaemia
+NCT01011478,Nausea and vomiting,0.0,1.0,196.0,191.0,1,1,1,1,max_pt,Nausea and vomiting
+NCT01061671,"Asthenia, Fatigue, and malaise",0.0,1.0,433.0,452.0,1,1,1,1,max_pt,"Asthenia, Fatigue, and malaise"
+NCT01061671,Dizziness,5.0,1.0,433.0,452.0,1,1,2,2,max_pt,Dizziness
+NCT01061671,Epistaxis,1.0,0.0,433.0,452.0,1,1,1,1,max_pt,Epistaxis
+NCT01061671,Pain,0.0,2.0,433.0,452.0,1,1,1,1,max_pt,Pain
+NCT01068626,Depression,1.0,0.0,30.0,29.0,1,1,1,1,max_pt,Depression
+NCT01375075,Pyrexia,0.0,0.0,27.0,28.0,1,1,1,1,max_pt,Pyrexia
+NCT01988571,Abdominal pain,1.0,0.0,139.0,140.0,1,1,1,1,max_pt,Abdominal pain
+NCT01988571,Diarrhoea,1.0,0.0,139.0,140.0,1,1,1,1,max_pt,Diarrhoea
+NCT01988571,Dyspnoea,0.0,2.0,139.0,140.0,1,1,1,1,max_pt,Dyspnoea
+NCT02135029,Pain,0.0,0.0,36.0,73.0,1,1,2,2,max_pt,Pain
+NCT02189837,Hepatic failure or damage,0.0,0.0,22.0,21.0,1,1,1,1,max_pt,Hepatic failure or damage
+NCT02546323,Dizziness,1.0,0.0,272.0,268.0,1,1,1,1,max_pt,Dizziness
+NCT02546323,Pyrexia,1.0,0.0,272.0,268.0,1,1,1,1,max_pt,Pyrexia
+NCT02546323,Vasculitis,0.0,1.0,272.0,268.0,1,1,1,1,max_pt,Vasculitis
+NCT02674204,Diarrhoea,0.0,1.0,1.0,1.0,1,1,1,1,max_pt,Diarrhoea
+NCT02743364,Abdominal pain,0.0,1.0,6.0,2.0,1,1,1,1,max_pt,Abdominal pain
+NCT02743364,Pancreatitis,5.0,1.0,6.0,2.0,1,1,1,1,max_pt,Pancreatitis

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated dataset and Data Descriptor."
+title: "CTG Safety: construction, validation, and analysis code"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Liang
+    given-names: Zitao
+    affiliation: "Institute of Medical Technology, Peking University, Beijing, 100191, China"
+repository-code: "https://github.com/Mine230210/CTG-Safety-public"
+doi: 10.6084/m9.figshare.33191478
+license: MIT

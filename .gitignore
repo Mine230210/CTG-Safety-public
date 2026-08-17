@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+*.log
+cache/
+outputs/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+local_config.*
+credentials.*
+.env
+AllPublicXML.zip

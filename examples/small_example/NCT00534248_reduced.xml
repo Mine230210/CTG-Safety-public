@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reduced public-record fixture for demonstrating the repository workflow. -->
+<clinical_study>
+  <id_info><nct_id>NCT00534248</nct_id></id_info>
+  <brief_title>A reduced CTG Safety example</brief_title>
+  <condition>Prevention study population</condition>
+  <results_arms>
+    <arm group_id="E1" role="Experimental" regimen="Active intervention" />
+    <arm group_id="E2" role="Placebo Comparator" regimen="Placebo" />
+  </results_arms>
+  <adverse_event type="OAE" name="Injection site erythema">
+    <count group_id="E1" affected="5351" at_risk="11094" />
+    <count group_id="E2" affected="483" at_risk="11116" />
+  </adverse_event>
+</clinical_study>

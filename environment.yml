@@ -1,0 +1,9 @@
+name: ctg-safety
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas=2.3.1
+  - rapidfuzz=3.13.0
+  - r-base=4.5.1
+  - r-meta=8.5_0
