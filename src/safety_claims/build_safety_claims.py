@@ -20,8 +20,9 @@ from pathlib import Path
 from typing import Any, Iterable
 
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 Z_975 = 1.959963984540054
+RD_COLUMNS = ("risk_difference", "rd_ci_lower", "rd_ci_upper")
 PLACEBO_PATTERNS = (
     r"\bplacebos?\b",
     r"\bnormal saline\b",
@@ -35,6 +36,23 @@ PLACEBO_PATTERNS = (
 )
 PLACEBO_RE = re.compile("|".join(PLACEBO_PATTERNS), re.IGNORECASE)
 ACTIVE_ROLES = {"experimental", "active comparator"}
+
+# Match the same submitted AE record in both results arms. Inner joins and the
+# non-null filters distinguish an observed zero from an unavailable record.
+MATCHED_AE_QUERY = """
+    SELECT t.ae_term_id, t.nct_id, t.event_type, t.organ_system_original,
+           t.event_name_original, t.mapping_status,
+           ai.subjects_affected AS a, ai.subjects_at_risk AS n1,
+           ap.subjects_affected AS c, ap.subjects_at_risk AS n0
+    FROM ae_terms AS t
+    JOIN ae_counts AS ai ON ai.ae_term_id=t.ae_term_id AND ai.result_arm_id=?
+    JOIN ae_counts AS ap ON ap.ae_term_id=t.ae_term_id AND ap.result_arm_id=?
+    WHERE t.nct_id=?
+      AND t.event_name_original IS NOT NULL AND trim(t.event_name_original)<>''
+      AND coalesce(t.mapping_status,'') <> 'metadata'
+      AND ai.subjects_affected IS NOT NULL AND ai.subjects_at_risk IS NOT NULL
+      AND ap.subjects_affected IS NOT NULL AND ap.subjects_at_risk IS NOT NULL
+"""
 
 
 def normalize(value: Any) -> str:
@@ -167,19 +185,32 @@ def classify_arms(source: sqlite3.Connection) -> list[dict[str, Any]]:
     return arms
 
 
-def format_number(value: float) -> str:
-    if value < 0.001:
-        return f"{value:.2e}"
-    if value < 0.01:
-        return f"{value:.4f}"
-    return f"{value:.3f}"
+def wilson_interval(x: int, n: int) -> tuple[float, float]:
+    p = x / n
+    z2 = Z_975**2
+    center = (x + z2 / 2) / (n + z2)
+    half = Z_975 * math.sqrt(n * p * (1 - p) + z2 / 4) / (n + z2)
+    return (0.0 if x == 0 else center - half,
+            1.0 if x == n else center + half)
+
+
+def newcombe_interval(a: int, n1: int, c: int, n0: int) -> tuple[float, float, float]:
+    p1, p0 = a / n1, c / n0
+    l1, u1 = wilson_interval(a, n1)
+    l0, u0 = wilson_interval(c, n0)
+    rd = p1 - p0
+    return (rd, rd - math.hypot(p1 - l1, u0 - p0),
+            rd + math.hypot(u1 - p1, p0 - l0))
 
 
 def effect_estimate(a: int, n1: int, c: int, n0: int) -> dict[str, Any]:
+    if None in (a, n1, c, n0):
+        return {"estimability_status": "invalid_counts"}
     if min(a, c) < 0 or min(n1, n0) <= 0 or a > n1 or c > n0:
         return {"estimability_status": "invalid_counts"}
+    rd = dict(zip(RD_COLUMNS, newcombe_interval(a, n1, c, n0)))
     if a == 0 and c == 0:
-        return {"estimability_status": "double_zero_not_estimable"}
+        return {"estimability_status": "double_zero_not_estimable", **rd}
     b, d = n1 - a, n0 - c
     correction = 0.5 if 0 in (a, b, c, d) else 0.0
     aa, bb, cc, dd = a + correction, b + correction, c + correction, d + correction
@@ -198,6 +229,7 @@ def effect_estimate(a: int, n1: int, c: int, n0: int) -> dict[str, Any]:
     else:
         direction = "no_clear_difference"
     return {
+        **rd,
         "estimability_status": "estimable",
         "continuity_correction": correction,
         "risk_ratio": rr,
@@ -217,31 +249,12 @@ def claim_sentence(
     n1: int,
     c: int,
     n0: int,
-    effect: dict[str, Any],
 ) -> str:
-    if effect["estimability_status"] != "estimable":
-        return (
-            f"For participants with {conditions}, {event_name} ({event_type}) was not observed "
-            f"in either the {intervention} or placebo arm ({a}/{n1} versus {c}/{n0}); "
-            "the risk ratio was not estimable."
-        )
-    direction = effect["direction_label"]
-    if direction == "higher_risk":
-        finding = "was associated with a statistically higher risk"
-    elif direction == "lower_risk":
-        finding = "was associated with a statistically lower risk"
-    else:
-        return (
-            f"Among participants with {conditions}, the risk of {event_name} ({event_type}) "
-            f"did not clearly differ between {intervention} and placebo ({a}/{n1} versus {c}/{n0}; "
-            f"RR {effect['risk_ratio']:.2f}, 95% CI {effect['ci_lower']:.2f}–{effect['ci_upper']:.2f}; "
-            f"P={format_number(effect['p_value'])})."
-        )
     return (
-        f"Among participants with {conditions}, {intervention} {finding} of {event_name} "
-        f"({event_type}) than placebo ({a}/{n1} versus {c}/{n0}; "
-        f"RR {effect['risk_ratio']:.2f}, 95% CI {effect['ci_lower']:.2f}–{effect['ci_upper']:.2f}; "
-        f"P={format_number(effect['p_value'])})."
+        f"Among participants with {normalize(conditions)}, {normalize(event_name)} ({event_type}) "
+        f"was reported in {a} of {n1} participants ({a/n1:.1%}) in the intervention arm "
+        f"({normalize(intervention) or 'regimen unspecified'}) and in {c} of {n0} participants "
+        f"({c/n0:.1%}) in the placebo arm."
     )
 
 
@@ -261,7 +274,8 @@ def main() -> None:
     parser.add_argument(
         "--source",
         type=Path,
-        default=Path("ctg_safety_release_20240324_llm/data/ctg_safety_20240324_with_llm.sqlite"),
+        required=True,
+        help="Path to a local SQLite input with registry, AE and structured regimen tables (opened read only)",
     )
     parser.add_argument(
         "--output",
@@ -272,16 +286,16 @@ def main() -> None:
     source_path = args.source.resolve()
     out = args.output.resolve()
     data_dir = out / "data"
+    claims_path = data_dir / "ctg_safety_claims.sqlite"
+    if claims_path.exists():
+        parser.error("The output database already exists; choose a new --output directory.")
     data_dir.mkdir(parents=True, exist_ok=True)
 
-    source = sqlite3.connect(f"file:{source_path.as_posix()}?mode=ro", uri=True)
+    source = sqlite3.connect(source_path.as_uri() + "?mode=ro", uri=True)
     source.row_factory = sqlite3.Row
     source.execute("PRAGMA query_only=ON")
     arms = classify_arms(source)
 
-    claims_path = data_dir / "ctg_safety_claims.sqlite"
-    if claims_path.exists():
-        claims_path.unlink()
     target = sqlite3.connect(claims_path)
     target.executescript(
         """
@@ -318,7 +332,8 @@ def main() -> None:
           continuity_correction REAL, estimability_status TEXT NOT NULL,
           direction_label TEXT, multiplicity_adjustment TEXT NOT NULL,
           effect_method TEXT NOT NULL, p_value_method TEXT NOT NULL,
-          claim_text TEXT NOT NULL, calculation_version TEXT NOT NULL
+          claim_text TEXT NOT NULL, calculation_version TEXT NOT NULL,
+          risk_difference REAL NOT NULL, rd_ci_lower REAL NOT NULL, rd_ci_upper REAL NOT NULL
         );
         CREATE INDEX idx_claims_nct ON safety_claims(nct_id);
         CREATE INDEX idx_claims_event ON safety_claims(event_type, event_name_original);
@@ -401,24 +416,10 @@ def main() -> None:
     claim_rows: list[tuple[Any, ...]] = []
     batch_size = 25000
     counts = defaultdict(int)
-    query = """
-        SELECT t.ae_term_id, t.nct_id, t.event_type, t.organ_system_original,
-               t.event_name_original, t.mapping_status,
-               ai.subjects_affected AS a, ai.subjects_at_risk AS n1,
-               ap.subjects_affected AS c, ap.subjects_at_risk AS n0
-        FROM ae_terms AS t
-        JOIN ae_counts AS ai ON ai.ae_term_id=t.ae_term_id AND ai.result_arm_id=?
-        JOIN ae_counts AS ap ON ap.ae_term_id=t.ae_term_id AND ap.result_arm_id=?
-        WHERE t.nct_id=?
-          AND t.event_name_original IS NOT NULL AND trim(t.event_name_original)<>''
-          AND coalesce(t.mapping_status,'') <> 'metadata'
-          AND ai.subjects_affected IS NOT NULL AND ai.subjects_at_risk IS NOT NULL
-          AND ap.subjects_affected IS NOT NULL AND ap.subjects_at_risk IS NOT NULL
-    """
     for pair in pairs:
         condition_original, condition_mesh = conditions.get(pair["nct_id"], ("the registered condition", ""))
         for row in source.execute(
-            query,
+            MATCHED_AE_QUERY,
             (pair["intervention_result_arm_id"], pair["placebo_result_arm_id"], pair["nct_id"]),
         ):
             a, n1, c, n0 = int(row["a"]), int(row["n1"]), int(row["c"]), int(row["n0"])
@@ -426,13 +427,13 @@ def main() -> None:
             event_type = "SAE" if row["event_type"] == "serious" else "OAE"
             counts[effect["estimability_status"]] += 1
             counts[event_type + "_candidate"] += 1
-            if effect["estimability_status"] != "estimable":
+            if effect["estimability_status"] == "invalid_counts":
                 continue
             claim_key = f"{pair['arm_pair_id']}|{row['ae_term_id']}|{row['event_type']}"
             claim_id = "CLAIM_" + hashlib.sha256(claim_key.encode()).hexdigest()[:24]
             sentence = claim_sentence(
                 condition_original, pair["intervention_label"], row["event_name_original"],
-                event_type, a, n1, c, n0, effect,
+                event_type, a, n1, c, n0,
             )
             claim_rows.append(
                 (
@@ -446,7 +447,7 @@ def main() -> None:
                     effect.get("p_value"), effect.get("continuity_correction"),
                     effect["estimability_status"], effect.get("direction_label"), "none",
                     "risk_ratio_log_wald_95ci", "two_sided_wald_log_rr",
-                    sentence, VERSION,
+                    sentence, VERSION, *(effect[field] for field in RD_COLUMNS),
                 )
             )
             counts[effect.get("direction_label") or "no_direction"] += 1
@@ -488,10 +489,11 @@ def main() -> None:
         writer.writerows(rows)
 
     summary = {
-        "release_id": "CTG_Safety_2024-03-24_v0.1.0",
+        "release_id": f"CTG_Safety_2024-03-24_v{VERSION}",
         "version": VERSION,
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "source_release": "CTG_Safety_2024-03-24_v0.1.0",
+        "source_snapshot_date": "2024-03-24",
+        "target_release": "CTG_Safety_2024-03-24_v0.1.1",
         "source_sqlite": str(source_path),
         "source_sha256": sha256_file(source_path),
         "eligibility": {
@@ -504,10 +506,11 @@ def main() -> None:
         },
         "statistics": {
             "effect": "risk ratio",
+            "risk_difference": "intervention minus placebo, raw counts, Newcombe method 10 95% CI",
             "confidence_interval": "two-sided 95% log-Wald",
             "p_value": "two-sided Wald test of log(RR)=0",
             "zero_cell_rule": "add 0.5 to all four cells only when any cell is zero",
-            "double_zero_rule": "retain as not estimable",
+            "double_zero_rule": "retain for RD, set RR, RR CI, P value and direction to null",
             "multiplicity_adjustment": "none",
         },
         "counts": {

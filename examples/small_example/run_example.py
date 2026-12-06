@@ -21,7 +21,7 @@ def main() -> None:
     a, n1 = int(counts[active]["affected"]), int(counts[active]["at_risk"])
     c, n0 = int(counts[placebo]["affected"]), int(counts[placebo]["at_risk"])
     effect = effect_estimate(a, n1, c, n0)
-    claim = claim_sentence(condition, arms[active]["regimen"], event.attrib["name"], event.attrib["type"], a, n1, c, n0, effect)
+    claim = claim_sentence(condition, arms[active]["regimen"], event.attrib["name"], event.attrib["type"], a, n1, c, n0)
     print(json.dumps({
         "nct_id": nct_id,
         "results_arms": arms,
@@ -29,6 +29,8 @@ def main() -> None:
         "arm_pair": [active, placebo],
         "risk_ratio": effect["risk_ratio"],
         "ci_95": [effect["ci_lower"], effect["ci_upper"]],
+        "risk_difference": effect["risk_difference"],
+        "rd_ci_95": [effect["rd_ci_lower"], effect["rd_ci_upper"]],
         "p_value": effect["p_value"],
         "direction_label": effect["direction_label"],
         "claim": claim,

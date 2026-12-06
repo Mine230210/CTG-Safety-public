@@ -7,6 +7,8 @@ def wilson(successes: int, total: int, z: float = 1.959963984540054) -> tuple[fl
     """Two-sided Wilson score interval for a binomial proportion."""
     if total <= 0:
         raise ValueError("total must be positive")
+    if not 0 <= successes <= total:
+        raise ValueError("successes must be between 0 and total")
     p = successes / total
     denominator = 1 + z * z / total
     centre = (p + z * z / (2 * total)) / denominator

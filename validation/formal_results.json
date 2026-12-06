@@ -1,17 +1,44 @@
 {
-  "xml_extraction": {"acceptable": 100, "sample": 100},
+  "dataset_version": "0.1.1",
+  "source_snapshot_date": "2024-03-24",
+  "validation_tasks": 5,
+  "sampled_units": 700,
+  "xml_extraction": {"acceptable": 100, "incorrect": 0, "indeterminate": 0, "sample": 100},
   "results_arm_linkage": {
-    "acceptable": 82,
+    "acceptable": 77,
     "sample": 100,
     "stored_links_correct": 64,
     "stored_links_reviewed": 64,
-    "missed_links": 17,
-    "indeterminate": 1
+    "missed_links": 21,
+    "incorrect": 21,
+    "indeterminate": 2
   },
   "terminology": {
-    "strict_mapping": {"acceptable": 90, "sample": 90},
-    "semantic_enhancement": {"acceptable": 105, "sample": 120},
-    "unmapped_decisions": {"acceptable": 63, "sample": 90}
+    "strict_mapping": {"acceptable": 89, "sample": 90},
+    "semantic_enhancement": {"acceptable": 98, "sample": 120},
+    "unmapped_decisions": {"acceptable": 61, "sample": 90},
+    "descriptive_total": {"acceptable": 248, "incorrect": 42, "indeterminate": 10, "sample": 300},
+    "by_vocabulary": {
+      "MeSH": {
+        "strict_mapping": {"acceptable": 29, "sample": 30},
+        "semantic_enhancement": {"acceptable": 36, "sample": 40},
+        "unmapped_decisions": {"acceptable": 25, "sample": 30}
+      },
+      "RxNorm": {
+        "strict_mapping": {"acceptable": 30, "sample": 30},
+        "semantic_enhancement": {"acceptable": 28, "sample": 40},
+        "unmapped_decisions": {"acceptable": 18, "sample": 30}
+      },
+      "MedDRA": {
+        "strict_mapping": {"acceptable": 30, "sample": 30},
+        "semantic_enhancement": {"acceptable": 34, "sample": 40},
+        "unmapped_decisions": {"acceptable": 18, "sample": 30}
+      }
+    }
   },
-  "llm_regimen": {"usable": 99, "sample": 100}
+  "llm_regimen": {"usable": 93, "not_usable": 7, "indeterminate": 0, "sample": 100},
+  "arm_pair_generation": {
+    "rule_compliance": {"compliant": 100, "noncompliant": 0, "indeterminate": 0, "sample": 100},
+    "clinical_comparability": {"no_apparent_concern": 43, "potential_concern": 52, "insufficient_information": 5}
+  }
 }

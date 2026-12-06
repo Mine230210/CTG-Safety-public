@@ -15,9 +15,21 @@ def read_jsonl(path: Path) -> dict[str, dict]:
     rows = {}
     with path.open(encoding="utf-8") as handle:
         for line in handle:
+            if not line.strip():
+                continue
             row = json.loads(line)
-            rows[row["record_id"]] = row
+            key = str(row["record_id"])
+            if key in rows:
+                raise ValueError("Duplicate record ID in a review file")
+            rows[key] = row
     return rows
+
+
+def judgment(row):
+    value = row.get("verdict") or row.get("decision")
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("Missing verdict or decision")
+    return value.strip().casefold()
 
 
 def main() -> None:
@@ -27,13 +39,18 @@ def main() -> None:
     parser.add_argument("--adjudication", type=Path, required=True)
     args = parser.parse_args()
     a, b, final = map(read_jsonl, (args.review_a, args.review_b, args.adjudication))
-    ids = sorted(set(a) & set(b))
-    disagreements = [key for key in ids if a[key].get("decision") != b[key].get("decision")]
-    missing_final = [key for key in disagreements if key not in final]
+    if a.keys() != b.keys() or not a:
+        raise SystemExit("The two AI review files must cover the same nonempty sample")
+    if final.keys() - a.keys():
+        raise SystemExit("Manual adjudication contains unexpected record IDs")
+    disagreements = sum(judgment(a[key]) != judgment(b[key]) for key in a)
+    manual_count = sum(bool(judgment(row)) for row in final.values())
+    missing_final = len(a) - manual_count
     print(json.dumps({
-        "records_reviewed_by_both": len(ids),
-        "reviewer_disagreements": len(disagreements),
-        "disagreements_without_adjudication": len(missing_final),
+        "records_reviewed_by_both": len(a),
+        "reviewer_disagreements": disagreements,
+        "records_manually_adjudicated": manual_count,
+        "records_without_manual_adjudication": missing_final,
     }, indent=2))
     if missing_final:
         raise SystemExit(1)

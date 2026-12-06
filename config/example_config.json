@@ -1,5 +1,5 @@
 {
-  "release_id": "CTG_Safety_2024-03-24_v0.1.0",
+  "release_id": "CTG_Safety_2024-03-24_v0.1.1",
   "source_snapshot_date": "2024-03-24",
   "source_root": "PATH_TO_EXTRACTED_CLINICALTRIALS_GOV_XML",
   "source_contents_file": "PATH_TO_CONTENTS_TXT",
@@ -11,7 +11,7 @@
   "database": "outputs/ctg_safety.sqlite",
   "mesh_version": "2026",
   "mesh_descriptor_xml": "PATH_TO_MeSH_DESCRIPTOR_XML",
-  "meddra_version": "FILL_LOCAL_VERSION",
+  "meddra_version": "29.0",
   "meddra_root": "PATH_TO_LOCALLY_LICENSED_MEDDRA_MedAscii",
   "rxnorm_seed_database": null,
   "llm_structured_json": "PATH_TO_STRUCTURED_REGIMEN_JSON",
