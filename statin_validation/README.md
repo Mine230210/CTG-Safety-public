@@ -59,11 +59,11 @@ pooled outcomes, except that CTT ratios reported as 1.00 are excluded for
 direction only. Spearman correlation and the median absolute difference use
 the natural log of both ratios and retain those reported as 1.00. Outcome
 labels that do not match under the frozen name normalization are reported
-separately in `*_reference_comparison.csv`. The separate
-`*_reference_display.csv` outputs (Supplementary Table S4) place two known
-label variants next to the corresponding reference outcomes and mark them as
-name-unmatched; this presentation step does not change any Table 3
-denominator or FDR result.
+separately in `*_reference_comparison.csv`. The generated
+`*_reference_display.csv` files show the outcome-level comparisons presented
+in Supplementary Table S6. Two known label variants are displayed beside their
+corresponding reference outcomes and marked as name-unmatched. This display
+does not affect the Table 3 denominators or FDR results.
 
 BH adjustment and the BY sensitivity adjustment are restricted to valid
 pooled SAE tests and are run separately for common- and random-effects P

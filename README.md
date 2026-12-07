@@ -10,7 +10,7 @@ Version 0.1.1 is based on the ClinicalTrials.gov XML snapshot downloaded on 24 M
 
 The complete SQLite database and corresponding CSV exports are distributed separately through Figshare. This repository provides the source code, configuration examples, LLM prompts, validation utilities and analysis scripts used to construct, assess and apply CTG Safety.
 
-**Dataset:** [CTG Safety v0.1.1 on Figshare](https://doi.org/10.6084/m9.figshare.33191478)
+**Dataset:** [CTG Safety v0.1.1 on Figshare](https://doi.org/10.6084/m9.figshare.33191478.v1)
 
 ## Dataset overview
 
@@ -82,7 +82,7 @@ Detailed validation methods and results are reported in the associated Data Desc
 
 ## Rare-event sensitivity analysis (Supplementary Table S2)
 
-[`rare_event_sensitivity.py`](src/safety_claims/rare_event_sensitivity.py) uses the public CTG Safety v0.1.1 SQLite database to compare whether the log-Wald and uncorrected Koopman 95% RR confidence intervals include 1. Supplementary Table S7 is a separate statin outcome-construction analysis.
+[`rare_event_sensitivity.py`](src/safety_claims/rare_event_sensitivity.py) uses the public CTG Safety v0.1.1 SQLite database to compare whether the log-Wald and uncorrected Koopman 95% RR confidence intervals include 1. Supplementary Table S7 reports the random-effects sensitivity analysis. Supplementary Table S8 reports the sensitivity analysis using alternative outcome-construction rules.
 
 Run from the repository root, substituting your local path to the downloaded SQLite file:
 
@@ -131,7 +131,7 @@ The code in this repository is released under the MIT License. The dataset is di
 
 ## Citation
 
-Please cite the associated CTG Safety Data Descriptor and use the citation provided in the [CTG Safety v0.1.1 dataset record on Figshare](https://doi.org/10.6084/m9.figshare.33191478).
+Please cite the associated CTG Safety Data Descriptor and use the citation provided in the [CTG Safety v0.1.1 dataset record on Figshare](https://doi.org/10.6084/m9.figshare.33191478.v1).
 
 **Dataset version:** 0.1.1
 

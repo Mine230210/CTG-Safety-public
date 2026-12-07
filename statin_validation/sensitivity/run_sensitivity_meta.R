@@ -9,14 +9,14 @@ for (analysis in names(analysis_files)) {
   proxy <- if (analysis == "OAE_SAE") "max_component" else "max_pt"
   alt <- read_analysis(repo, analysis, proxy)
   primary <- read_analysis(repo, analysis, "capped_sum")
-  # Vary outcome construction under the same common-effect model (Table S7).
+  # Vary outcome construction under the same common-effect model (Table S8).
   alternatives <- analyse_outcomes(alt)
   comparison <- merge(analyse_outcomes(primary), alternatives, by = "endpoint",
                       all = TRUE, suffixes = c("_capped_sum", "_alternative"))
   comparison$alternative_proxy <- proxy
   write.csv(comparison, file.path(out, paste0(tolower(analysis), "_outcome_construction.csv")),
             row.names = FALSE)
-  # Vary the model on unchanged capped-sum inputs (Table S6), with SAE FDR
+  # Vary the model on unchanged capped-sum inputs (Table S7), with SAE FDR
   # applied separately to available common and random pooled p-values.
   rem <- adjust_primary_fdr(analyse_outcomes(primary, random_effects = TRUE), analysis)
   write.csv(rem, file.path(out, paste0(tolower(analysis), "_capped_sum_random_effects.csv")),

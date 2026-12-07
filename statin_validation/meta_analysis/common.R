@@ -181,7 +181,7 @@ compare_reference <- function(results, reference) {
 }
 
 reference_display <- function(comparison) {
-  # S4 displays two known outcome-label variants together for transparency.
+  # Supplementary Table S6 displays two known outcome-label variants together for transparency.
   # These labels are reference outcomes, not an AE/PT crosswalk. Match after
   # calculating Table 3; do not change the frozen comparison set or FDR.
   aliases <- c("Dementia including Alzheimer's" = "Dementia including Alzheimer's disease",
